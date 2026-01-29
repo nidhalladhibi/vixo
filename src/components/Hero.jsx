@@ -187,7 +187,7 @@ function Hero() {
         {/* Badge */}
         <div style={styles.badge}>
           <CheckCircle size={16} />
-          Trusted by 5000+ Companies
+          Trusted by 221+ Companies
         </div>
 
         {/* Main Title */}
@@ -262,7 +262,7 @@ function Hero() {
               <div style={styles.statLabel}>Client Satisfaction</div>
             </Col>
             <Col md={3} sm={6}>
-              <div style={styles.statNumber}>5000+</div>
+              <div style={styles.statNumber}>223+</div>
               <div style={styles.statLabel}>Projects Delivered</div>
             </Col>
             <Col md={3} sm={6}>

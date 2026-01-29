@@ -285,7 +285,7 @@ function Services() {
   ];
 
   const stats = [
-    { number: "500+", label: "Projects Completed", icon: <Award size={24} /> },
+    { number: "223+", label: "Projects Completed", icon: <Award size={24} /> },
     { number: "98%", label: "Client Satisfaction", icon: <CheckCircle size={24} /> },
     { number: "24/7", label: "Support Available", icon: <Clock size={24} /> },
     { number: "50+", label: "Team Experts", icon: <Users size={24} /> },

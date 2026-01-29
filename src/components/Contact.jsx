@@ -1,10 +1,10 @@
 import React, { useState } from 'react';
 import { Container, Row, Col, Form } from "react-bootstrap";
-import { 
-  Phone, 
-  Mail, 
-  MessageCircle, 
-  Send, 
+import {
+  Phone,
+  Mail,
+  MessageCircle,
+  Send,
   CheckCircle,
   MapPin,
   Clock,
@@ -260,7 +260,8 @@ function Contact() {
       icon: <MessageCircle size={24} />,
       title: "Social Media",
       values: [
-        { type: "Instagram", value: "Instagram", link: "https://instagram.com/vixo" },
+        { type: "Instagram", value: "Instagram", link: "https://www.instagram.com/vixo.tn?igsh=cjRvZmtzMGhnbzg1&utm_source=qr" },
+        { type: "Facebook", value: "Facebook", link: "https://www.facebook.com/people/Vixo/61587272546776/?mibextid=wwXIfr&rdid=TnCNJLjiY3Yh5vKl&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F182pS3r5zz%2F%3Fmibextid%3DwwXIfr" },
         { type: "LinkedIn", value: "LinkedIn", link: "https://linkedin.com/company/vixo" },
         { type: "Tiktok", value: "Tiktok", link: "https://tiktok.com/@vixoagency" },
         { type: "Twitter", value: "@vixoagency", link: "https://twitter.com/vixoagency" },
@@ -301,13 +302,13 @@ function Contact() {
             <Star size={16} />
             Let's Build Something Amazing Together
           </div>
-          
+
           <h2 style={styles.title}>
             Ready to Transform Your <span style={{ color: '#3b82f6' }}>Business</span>?
           </h2>
-          
+
           <p style={styles.subtitle}>
-            Get in touch with our expert team. We'll help you create a customized 
+            Get in touch with our expert team. We'll help you create a customized
             solution that drives real results for your business.
           </p>
         </div>
@@ -317,9 +318,9 @@ function Contact() {
           <Col lg={7}>
             <div style={styles.contactCard}>
               <div style={{ marginBottom: '30px' }}>
-                <h3 style={{ 
-                  fontSize: '2rem', 
-                  fontWeight: '700', 
+                <h3 style={{
+                  fontSize: '2rem',
+                  fontWeight: '700',
                   color: '#1e293b',
                   marginBottom: '10px',
                 }}>
@@ -349,7 +350,7 @@ function Contact() {
                           onChange={handleInputChange}
                           required
                           style={styles.input}
-                          onFocus={(e) => e.target.style = {...styles.input, ...styles.inputFocus}}
+                          onFocus={(e) => e.target.style = { ...styles.input, ...styles.inputFocus }}
                           onBlur={(e) => e.target.style = styles.input}
                           placeholder="John Doe"
                         />
@@ -365,7 +366,7 @@ function Contact() {
                           onChange={handleInputChange}
                           required
                           style={styles.input}
-                          onFocus={(e) => e.target.style = {...styles.input, ...styles.inputFocus}}
+                          onFocus={(e) => e.target.style = { ...styles.input, ...styles.inputFocus }}
                           onBlur={(e) => e.target.style = styles.input}
                           placeholder="john@example.com"
                         />
@@ -383,7 +384,7 @@ function Contact() {
                           value={formData.phone}
                           onChange={handleInputChange}
                           style={styles.input}
-                          onFocus={(e) => e.target.style = {...styles.input, ...styles.inputFocus}}
+                          onFocus={(e) => e.target.style = { ...styles.input, ...styles.inputFocus }}
                           onBlur={(e) => e.target.style = styles.input}
                           placeholder="+216 XX XXX XXX"
                         />
@@ -398,7 +399,7 @@ function Contact() {
                           value={formData.company}
                           onChange={handleInputChange}
                           style={styles.input}
-                          onFocus={(e) => e.target.style = {...styles.input, ...styles.inputFocus}}
+                          onFocus={(e) => e.target.style = { ...styles.input, ...styles.inputFocus }}
                           onBlur={(e) => e.target.style = styles.input}
                           placeholder="Your Company"
                         />
@@ -414,7 +415,7 @@ function Contact() {
                       onChange={handleInputChange}
                       required
                       style={styles.textarea}
-                      onFocus={(e) => e.target.style = {...styles.textarea, ...styles.inputFocus}}
+                      onFocus={(e) => e.target.style = { ...styles.textarea, ...styles.inputFocus }}
                       onBlur={(e) => e.target.style = styles.textarea}
                       placeholder="Tell us about your project or inquiry..."
                     />
@@ -445,8 +446,8 @@ function Contact() {
                       ...styles.submitButton,
                       ...(hoverStates.submit ? styles.submitButtonHover : {})
                     }}
-                    onMouseEnter={() => setHoverStates({...hoverStates, submit: true})}
-                    onMouseLeave={() => setHoverStates({...hoverStates, submit: false})}
+                    onMouseEnter={() => setHoverStates({ ...hoverStates, submit: true })}
+                    onMouseLeave={() => setHoverStates({ ...hoverStates, submit: false })}
                   >
                     <Send size={20} />
                     Send Message
@@ -461,9 +462,9 @@ function Contact() {
           <Col lg={5}>
             <div style={styles.contactInfo}>
               <div style={{ marginBottom: '30px' }}>
-                <h3 style={{ 
-                  fontSize: '2rem', 
-                  fontWeight: '700', 
+                <h3 style={{
+                  fontSize: '2rem',
+                  fontWeight: '700',
                   color: '#1e293b',
                   marginBottom: '10px',
                 }}>
@@ -482,10 +483,10 @@ function Contact() {
                     ...styles.contactItem,
                     ...(hoverStates[`info-${index}`] ? styles.contactItemHover : {})
                   }}
-                  onMouseEnter={() => setHoverStates({...hoverStates, [`info-${index}`]: true})}
-                  onMouseLeave={() => setHoverStates({...hoverStates, [`info-${index}`]: false})}
+                  onMouseEnter={() => setHoverStates({ ...hoverStates, [`info-${index}`]: true })}
+                  onMouseLeave={() => setHoverStates({ ...hoverStates, [`info-${index}`]: false })}
                 >
-                  <div style={{...styles.contactIcon, backgroundColor: `${info.color}15`}}>
+                  <div style={{ ...styles.contactIcon, backgroundColor: `${info.color}15` }}>
                     <div style={{ color: info.color }}>
                       {info.icon}
                     </div>
@@ -505,8 +506,8 @@ function Contact() {
                             ...styles.contactValue,
                             ...(hoverStates[`link-${index}-${idx}`] ? styles.contactValueHover : {})
                           }}
-                          onMouseEnter={() => setHoverStates({...hoverStates, [`link-${index}-${idx}`]: true})}
-                          onMouseLeave={() => setHoverStates({...hoverStates, [`link-${index}-${idx}`]: false})}
+                          onMouseEnter={() => setHoverStates({ ...hoverStates, [`link-${index}-${idx}`]: true })}
+                          onMouseLeave={() => setHoverStates({ ...hoverStates, [`link-${index}-${idx}`]: false })}
                         >
                           {item.value}
                         </a>
@@ -601,7 +602,7 @@ function Contact() {
         background: 'radial-gradient(circle, rgba(59, 130, 246, 0.1) 0%, transparent 70%)',
         zIndex: '0',
       }}></div>
-      
+
       <div style={{
         position: 'absolute',
         bottom: '20%',

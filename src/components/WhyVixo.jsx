@@ -223,7 +223,7 @@ function WhyVixo() {
   const stats = [
     { number: "98%", label: "Client Satisfaction Rate", icon: <Award size={24} /> },
     { number: "24/7", label: "Support Availability", icon: <Clock size={24} /> },
-    { number: "500+", label: "Projects Delivered", icon: <CheckCircle size={24} /> },
+    { number: "223+", label: "Projects Delivered", icon: <CheckCircle size={24} /> },
     { number: "40%", label: "Faster Delivery", icon: <TrendingUp size={24} /> },
   ];
 
@@ -232,7 +232,7 @@ function WhyVixo() {
     { feature: "Support Response Time", vixo: "< 1 Hour", others: "24-48 Hours" },
     { feature: "Design Revisions", vixo: "Unlimited", others: "2-3 Revisions" },
     { feature: "Security Protocols", vixo: "Enterprise Grade", others: "Basic" },
-    { feature: "Team Expertise", vixo: "10+ Years Avg", others: "2-3 Years Avg" },
+    { feature: "Team Expertise", vixo: "3+ Years Avg", others: "2-3 Years Avg" },
   ];
 
   return (
