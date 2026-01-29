@@ -1,0 +1,18 @@
+body {
+  scroll-behavior: smooth;
+}
+
+.hero {
+  background: linear-gradient(135deg, #4c1d95, #000);
+  padding: 120px 0;
+}
+
+.btn-primary {
+  background-color: #6c2bd9;
+  border: none;
+}
+
+.card {
+  border: none;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
